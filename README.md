@@ -90,3 +90,16 @@ opens the menu.
 * Installed app: `%LOCALAPPDATA%\Programs\CoverWall`
 * Settings: `%APPDATA%\CoverWall\config.json`
 * Generated wallpapers, cover cache, log: `%LOCALAPPDATA%\CoverWall\`
+
+## Making a release
+
+```powershell
+.\build.ps1
+.\.venv\Scripts\python.exe tools\make_release.py   # dist\CoverWall-<version>-win64.zip, licenses included
+```
+
+## License
+
+CoverWall is under the [MIT License](LICENSE). The downloadable app bundles Qt for Python (PySide6,
+LGPL v3), Pillow, comtypes, uiautomation, PyWinRT and Python under their own licenses: see
+[THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt) and the [licenses](licenses) folder.

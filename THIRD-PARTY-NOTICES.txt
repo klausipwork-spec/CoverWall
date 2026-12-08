@@ -1,0 +1,33 @@
+CoverWall's own code is under the MIT License (see LICENSE).
+
+The CoverWall.exe download bundles the following software. Each is the work of its own authors
+and is used under its own license; the full texts are in the "licenses" folder.
+
+Component                    Version   License                              File
+---------------------------  --------  -----------------------------------  ----------------------
+Qt for Python (PySide6),     6.12.1    GNU LGPL v3 (which builds on the     licenses/LGPL-3.0.txt
+  Shiboken6 and the Qt 6               GNU GPL v3)                          licenses/GPL-3.0.txt
+  libraries it ships with
+Pillow                       13.0.0    MIT-CMU (HPND)                       licenses/Pillow.txt
+comtypes                     1.5.0     MIT                                  licenses/comtypes.txt
+uiautomation                 2.0.29    Apache License 2.0                   licenses/uiautomation.txt
+PyWinRT (winrt-runtime and   4.2.1     MIT                                  licenses/pywinrt.txt
+  winrt-Windows.* packages)
+Python                       3.13      PSF License Agreement                licenses/Python.txt
+PyInstaller bootloader       6.22.3    GPL v2+ with an exception that       licenses/PyInstaller.txt
+                                       allows distributing programs built
+                                       with it
+
+Qt for Python and Qt (LGPL v3)
+  Source code: https://code.qt.io/cgit/pyside/pyside-setup.git and https://download.qt.io/
+  CoverWall uses them unmodified, as separate DLL / .pyd files in the _internal folder, so you
+  can replace them with your own builds of the same version. Qt itself contains further
+  third-party components, listed at https://doc.qt.io/qt-6/licenses-used-in-qt.html
+
+Project pages
+  Pillow        https://python-pillow.org
+  comtypes      https://github.com/enthought/comtypes
+  uiautomation  https://github.com/yinkaisheng/Python-UIAutomation-for-Windows
+  PyWinRT       https://github.com/pywinrt/pywinrt
+  Python        https://www.python.org
+  PyInstaller   https://pyinstaller.org
