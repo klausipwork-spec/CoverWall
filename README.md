@@ -11,7 +11,13 @@ With more than one screen, the cover stays on the main screen and its colours ca
 
 ![Three screens: a portrait screen either side of the main one, all in the cover's colours](docs/screenshot-screens.jpg)
 
-## Install / update
+## Download
+
+Get **CoverWall-…-win64.zip** from the [latest release](https://github.com/klausipwork-spec/CoverWall/releases/latest),
+unzip it anywhere and run `CoverWall.exe` (no Python needed). Windows may warn that the app isn't
+signed: click **More info → Run anyway**.
+
+## Build from source / install
 
 ```powershell
 .\build.ps1     # builds dist\CoverWall\CoverWall.exe
