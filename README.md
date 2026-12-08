@@ -5,6 +5,12 @@ in the middle of the main screen as a square, with a frosted blur of its own col
 rest of the desktop. The song title, a seek bar and ⏮ ⏯ ⏭ buttons sit right on the desktop, so you
 can click them there.
 
+![The main screen: the cover in the middle, the song, seek bar and buttons right on the desktop](docs/screenshot-main.jpg)
+
+With more than one screen, the cover stays on the main screen and its colours carry on across the others:
+
+![Three screens: a portrait screen either side of the main one, all in the cover's colours](docs/screenshot-screens.jpg)
+
 ## Install / update
 
 ```powershell
