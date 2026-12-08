@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# PyInstaller output
+build/
+dist/
+
+# shortcut that install.ps1 points at this machine's installed copy
+*.lnk
